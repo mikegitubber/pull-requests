@@ -1,0 +1,2 @@
+Hi! I'm trying to create a new pull request in this repository.
+Thanks for your JavaScript course!
